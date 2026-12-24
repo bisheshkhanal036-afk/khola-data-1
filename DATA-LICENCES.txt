@@ -5,13 +5,23 @@ resampled to a 30 m grid (EPSG:32645), stored as rounded codes, and, for outline
 The providers do not endorse this site. Each source keeps its own licence; the MIT licence of
 the Khola code does not cover the data.
 
+Licence texts
+  CC BY 4.0        https://creativecommons.org/licenses/by/4.0/
+  CC BY-SA 4.0     https://creativecommons.org/licenses/by-sa/4.0/
+  CC BY-NC 4.0     https://creativecommons.org/licenses/by-nc/4.0/
+  CC BY 3.0 IGO    https://creativecommons.org/licenses/by/3.0/igo/
+  ODbL 1.0         https://opendatacommons.org/licenses/odbl/1-0/
+
+A map that combines ODbL layers with the CC BY-SA soil layer falls under two share-alike licences
+that may conflict. Check both before you pass such a map on.
+
 Terrain (dem_elevation, dem_slope, twi, hand, drainage_density)
   Google GEM-15 v1.1, CC BY 4.0, with gaps filled from Copernicus GLO-30.
 Roads, rivers, buildings (dist_to_river, dist_to_road, building_density, building_count, buildings/)
   OpenStreetMap, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright
   These layers are offered under the ODbL as well.
 Population (population_density)
-  Meta and CIESIN HRSL, CC BY 4.0.
+  Meta and CIESIN HRSL, CC BY 4.0, scaled to UNFPA district projections (COD-PS), CC BY 3.0 IGO.
 Land cover (worldcover_land_cover)
   ESA WorldCover 2021 v200, CC BY 4.0.
 Soil (soil_infiltration)
@@ -19,7 +29,7 @@ Soil (soil_infiltration)
 Rainfall (precipitation_chirps)
   CHIRPS 2.0, public domain.
 Flood hazard (flood_hazard_meteor)
-  METEOR Project, ODbL. This layer is offered under the ODbL as well.
+  METEOR Project, ODbL 1.0. This layer is offered under the ODbL as well.
 Districts (places/districts)
   OCHA/HDX "Nepal - Subnational Administrative Boundaries" (COD-AB), Survey Department of Nepal
   and the UN Resident Coordinator's Office, CC BY-IGO, https://data.humdata.org/dataset/cod-ab-npl
@@ -76,7 +86,7 @@ observed_nepal_2024_terai
   United Nations Satellite Centre (UNOSAT). Satellite detected water extent, Koshi and Madhesh Provinces, Nepal, as of 27 September 2024 (Sentinel-1 SAR, acquired 27 Sep 2024 00:11 UTC). Licensed CC BY-SA. https://data.humdata.org/dataset/satellite-detected-water-extent-koshi-and-madhesh-provinces-nepal-as-of-27-september-2024
 
 observed_rasuwa_2026
-  FloodHUB project team. Hand-digitized post-event flood extent, Rasuwa/Bhote Koshi-Trishuli-Narayani corridor flood of 26 August 2026, digitized from PlanetScope images. Imagery © 2026 Planet Labs PBC, from the Planet Crisis Response Program, licensed CC BY-NC 4.0 (non-commercial use only). https://source.coop/planet/disasterdata/nepal-flash-flood-2026-08-26
+  Khola project team. Hand-digitized post-event flood extent, Rasuwa/Bhote Koshi-Trishuli-Narayani corridor flood of 26 August 2026, digitized from PlanetScope images. Imagery © 2026 Planet Labs PBC, from the Planet Crisis Response Program, licensed CC BY-NC 4.0 (non-commercial use only). https://source.coop/planet/disasterdata/nepal-flash-flood-2026-08-26
 
 observed_nepal_2026_emsr927
   Copernicus Emergency Management Service (© 2026 European Union), [EMSR927] Syapru Besi (AOI01): Grading Map; [EMSR927] Timure (AOI02): Grading Map; [EMSR927] Bidur (AOI03): Grading Map. https://mapping.emergency.copernicus.eu/activations/EMSR927/. Observed event extent only, simplified. Provided for information only, without warranty.
